@@ -10,30 +10,30 @@
       "architectures": {
         "x86_64": [
           {
-            "kernel": "7.0.0-30-generic",
-            "version": "7.0.0-30.30",
-            "source_version": "7.0.0-30.30",
-            "snapshot": "20260818T113016Z"
+            "kernel": "7.0.0-43-generic",
+            "version": "7.0.0-43.43",
+            "source_version": "7.0.0-43.43",
+            "snapshot": "20261113T152536Z"
           },
           {
-            "kernel": "7.0.0-31-generic",
-            "version": "7.0.0-31.31",
-            "source_version": "7.0.0-31.31",
-            "snapshot": "20260910T090621Z"
+            "kernel": "7.0.0-44-generic",
+            "version": "7.0.0-44.44",
+            "source_version": "7.0.0-44.44",
+            "snapshot": "20261120T011732Z"
           }
         ],
         "aarch64": [
           {
-            "kernel": "7.0.0-30-generic",
-            "version": "7.0.0-30.30",
-            "source_version": "7.0.0-30.30",
-            "snapshot": "20260818T113016Z"
+            "kernel": "7.0.0-43-generic",
+            "version": "7.0.0-43.43",
+            "source_version": "7.0.0-43.43",
+            "snapshot": "20261113T152536Z"
           },
           {
-            "kernel": "7.0.0-31-generic",
-            "version": "7.0.0-31.31",
-            "source_version": "7.0.0-31.31",
-            "snapshot": "20260910T090621Z"
+            "kernel": "7.0.0-44-generic",
+            "version": "7.0.0-44.44",
+            "source_version": "7.0.0-44.44",
+            "snapshot": "20261120T011732Z"
           }
         ]
       }
@@ -47,33 +47,33 @@
       "architectures": {
         "x86_64": [
           {
-            "kernel": "7.0.0-30-generic",
-            "version": "7.0.0-30.30~24.04.1",
-            "source_version": "7.0.0-30.30~24.04.1",
-            "snapshot": "20260821T072458Z",
+            "kernel": "7.0.0-38-generic",
+            "version": "7.0.0-38.38~24.04.4",
+            "source_version": "7.0.0-38.38~24.04.4",
+            "snapshot": "20261015T005723Z",
             "source_name": "linux-hwe-7.0"
           },
           {
-            "kernel": "7.0.0-31-generic",
-            "version": "7.0.0-31.31~24.04.1",
-            "source_version": "7.0.0-31.31~24.04.1",
-            "snapshot": "20260910T090621Z",
+            "kernel": "7.0.0-43-generic",
+            "version": "7.0.0-43.43~24.04.1",
+            "source_version": "7.0.0-43.43~24.04.1",
+            "snapshot": "20261113T152536Z",
             "source_name": "linux-hwe-7.0"
           }
         ],
         "aarch64": [
           {
-            "kernel": "7.0.0-30-generic",
-            "version": "7.0.0-30.30~24.04.1",
-            "source_version": "7.0.0-30.30~24.04.1",
-            "snapshot": "20260821T072458Z",
+            "kernel": "7.0.0-38-generic",
+            "version": "7.0.0-38.38~24.04.4",
+            "source_version": "7.0.0-38.38~24.04.4",
+            "snapshot": "20261015T005723Z",
             "source_name": "linux-hwe-7.0"
           },
           {
-            "kernel": "7.0.0-31-generic",
-            "version": "7.0.0-31.31~24.04.1",
-            "source_version": "7.0.0-31.31~24.04.1",
-            "snapshot": "20260910T090621Z",
+            "kernel": "7.0.0-43-generic",
+            "version": "7.0.0-43.43~24.04.1",
+            "source_version": "7.0.0-43.43~24.04.1",
+            "snapshot": "20261113T152536Z",
             "source_name": "linux-hwe-7.0"
           }
         ]
@@ -87,30 +87,30 @@
       "architectures": {
         "x86_64": [
           {
-            "kernel": "7.1.7+deb13-amd64",
-            "version": "7.1.7-1~bpo13+1",
-            "source_version": "7.1.7-1~bpo13+1",
-            "snapshot": "20260820T105107Z"
+            "kernel": "7.2.12+deb13-amd64",
+            "version": "7.2.12-1~bpo13+1",
+            "source_version": "7.2.12-1~bpo13+1",
+            "snapshot": "20261113T152536Z"
           },
           {
-            "kernel": "7.1.8+deb13-amd64",
-            "version": "7.1.8-1~bpo13+1",
-            "source_version": "7.1.8-1~bpo13+1",
-            "snapshot": "20260821T072458Z"
+            "kernel": "7.3.4+deb13-amd64",
+            "version": "7.3.4-1~bpo13+1",
+            "source_version": "7.3.4-1~bpo13+1",
+            "snapshot": "20261121T063741Z"
           }
         ],
         "aarch64": [
           {
-            "kernel": "7.1.7+deb13-arm64",
-            "version": "7.1.7-1~bpo13+1",
-            "source_version": "7.1.7-1~bpo13+1",
-            "snapshot": "20260820T105107Z"
+            "kernel": "7.2.12+deb13-arm64",
+            "version": "7.2.12-1~bpo13+1",
+            "source_version": "7.2.12-1~bpo13+1",
+            "snapshot": "20261113T152536Z"
           },
           {
-            "kernel": "7.1.8+deb13-arm64",
-            "version": "7.1.8-1~bpo13+1",
-            "source_version": "7.1.8-1~bpo13+1",
-            "snapshot": "20260821T072458Z"
+            "kernel": "7.3.4+deb13-arm64",
+            "version": "7.3.4-1~bpo13+1",
+            "source_version": "7.3.4-1~bpo13+1",
+            "snapshot": "20261121T063741Z"
           }
         ]
       }
@@ -123,65 +123,65 @@
       "architectures": {
         "x86_64": [
           {
-            "nvr": "kernel-7.2.4-100.fc43",
+            "nvr": "kernel-7.3.3-100.fc43",
             "signing_fingerprint": "c6e7f081cf80e13146676e88829b606631645531",
             "artifacts": {
-              "cargo-1.98.0-1.fc43.x86_64.rpm": "cfcf6565e1a2bab18ea749edde8845fd597d4d51c2103e6eef1958bbda93099d",
-              "kernel-7.2.4-100.fc43.src.rpm": "7ac62f9b0116946a207e76ef632ea28561486f1a83f1e5b5d88fd103c916e225",
-              "kernel-core-7.2.4-100.fc43.x86_64.rpm": "c4bfd5d8d0dd05c00f6426565c566dc9864f49c114a4341e8502fad3f6d79480",
-              "kernel-devel-7.2.4-100.fc43.x86_64.rpm": "442c109790f09e5af5732322621b6552ba0c4bcf59aa8c525faa83be442bd824",
-              "kernel-modules-core-7.2.4-100.fc43.x86_64.rpm": "5a8cdfae5fe648362827e5ff3d35983cd2457802469b16514de84f4e61d53196",
-              "rust-1.98.0-1.fc43.x86_64.rpm": "16fa229e596eee965210ec2cd0bb8b77f4c68035cac135bdefb99eb1ca101f4e",
-              "rust-src-1.98.0-1.fc43.noarch.rpm": "895bcb00ab39745c3d06ec00f6be5458f7e1e0fb4585d3f733397fd6bbfeaf22",
-              "rust-std-static-1.98.0-1.fc43.x86_64.rpm": "56fbe39548c66582bc0166d679fdd89abca450937bfd24ea2ae96472361ab5cf",
-              "rustfmt-1.98.0-1.fc43.x86_64.rpm": "048cdfe15b63da5416a10febeb2d7bb3684f5af2df65f9304e336136a0f135aa"
+              "cargo-1.99.1-2.fc43.x86_64.rpm": "6f4ecef5035fad38b377a3af462204ffaa524e917177259d5aace900135bb355",
+              "kernel-7.3.3-100.fc43.src.rpm": "a39345ef854138e0cdc6ba738df9c331d45f0dc01e4161749d843353271088ce",
+              "kernel-core-7.3.3-100.fc43.x86_64.rpm": "e1c91625555cc9ecae1be9420c934c05458b97f7277f0791d6c96d72afa97b09",
+              "kernel-devel-7.3.3-100.fc43.x86_64.rpm": "062a8f0e40077231861cd89d34a864b1b7d471b9b2b31d7ce24e939f265d3d3e",
+              "kernel-modules-core-7.3.3-100.fc43.x86_64.rpm": "7cd62a5465580100c14132f88623ee7e9efd9eba4dc77bd0efbd9b0833fdb8c0",
+              "rust-1.99.1-2.fc43.x86_64.rpm": "0f5e85cef5b2bf137d41ac24781ee02c182ff4118db2a70f1f6f56379839bdd2",
+              "rust-src-1.99.1-2.fc43.noarch.rpm": "9a14e8f7125152acd92be26076e715ce65754ddbfd5c6430c56bb2e8550f1095",
+              "rust-std-static-1.99.1-2.fc43.x86_64.rpm": "9478f1431d5312c087264012196c67d6e05ddaf6cf03cf10c83d948bcac40777",
+              "rustfmt-1.99.1-2.fc43.x86_64.rpm": "d2729a90fcacce0c955ac381250e658f4e8f6fcb9ba468129c7d82595a323807"
             }
           },
           {
-            "nvr": "kernel-7.2.5-100.fc43",
+            "nvr": "kernel-7.3.4-100.fc43",
             "signing_fingerprint": "c6e7f081cf80e13146676e88829b606631645531",
             "artifacts": {
-              "cargo-1.98.0-1.fc43.x86_64.rpm": "cfcf6565e1a2bab18ea749edde8845fd597d4d51c2103e6eef1958bbda93099d",
-              "kernel-7.2.5-100.fc43.src.rpm": "8e1048bd316560b4436ddf4857c4d3ba226f5de85a8a275d9f54c30166f4c687",
-              "kernel-core-7.2.5-100.fc43.x86_64.rpm": "02ec141568d6362e6c4835f7fe007f335b4ebdeb669680811a16343e95f1bb78",
-              "kernel-devel-7.2.5-100.fc43.x86_64.rpm": "450e5be05b66460e0e0c425740910a0adecf275aabe796480ba1825e63583860",
-              "kernel-modules-core-7.2.5-100.fc43.x86_64.rpm": "536d3727d1dcb063666786f363099f03d3e595cec12efdf2d5e84dab79cdbf58",
-              "rust-1.98.0-1.fc43.x86_64.rpm": "16fa229e596eee965210ec2cd0bb8b77f4c68035cac135bdefb99eb1ca101f4e",
-              "rust-src-1.98.0-1.fc43.noarch.rpm": "895bcb00ab39745c3d06ec00f6be5458f7e1e0fb4585d3f733397fd6bbfeaf22",
-              "rust-std-static-1.98.0-1.fc43.x86_64.rpm": "56fbe39548c66582bc0166d679fdd89abca450937bfd24ea2ae96472361ab5cf",
-              "rustfmt-1.98.0-1.fc43.x86_64.rpm": "048cdfe15b63da5416a10febeb2d7bb3684f5af2df65f9304e336136a0f135aa"
+              "cargo-1.99.1-2.fc43.x86_64.rpm": "6f4ecef5035fad38b377a3af462204ffaa524e917177259d5aace900135bb355",
+              "kernel-7.3.4-100.fc43.src.rpm": "f716f9dd5da6ba8f87533bb500490684019203e4e2e0f9e3ef7fec45bf1d0807",
+              "kernel-core-7.3.4-100.fc43.x86_64.rpm": "e93f3b27dc2644d9c8f71ed6bd7df48b09e22254fa15e2fba50b7b4dd4351dc0",
+              "kernel-devel-7.3.4-100.fc43.x86_64.rpm": "8f697b13808068bcdf8e3ec43943bed852015c377de864767f4bd966811a0220",
+              "kernel-modules-core-7.3.4-100.fc43.x86_64.rpm": "3a1999ba44f713da1435e38ddf18d48ab9d43d17c3764816efc18c7cd6d3e725",
+              "rust-1.99.1-2.fc43.x86_64.rpm": "0f5e85cef5b2bf137d41ac24781ee02c182ff4118db2a70f1f6f56379839bdd2",
+              "rust-src-1.99.1-2.fc43.noarch.rpm": "9a14e8f7125152acd92be26076e715ce65754ddbfd5c6430c56bb2e8550f1095",
+              "rust-std-static-1.99.1-2.fc43.x86_64.rpm": "9478f1431d5312c087264012196c67d6e05ddaf6cf03cf10c83d948bcac40777",
+              "rustfmt-1.99.1-2.fc43.x86_64.rpm": "d2729a90fcacce0c955ac381250e658f4e8f6fcb9ba468129c7d82595a323807"
             }
           }
         ],
         "aarch64": [
           {
-            "nvr": "kernel-7.2.4-100.fc43",
+            "nvr": "kernel-7.3.3-100.fc43",
             "signing_fingerprint": "c6e7f081cf80e13146676e88829b606631645531",
             "artifacts": {
-              "cargo-1.98.0-1.fc43.aarch64.rpm": "0e0535d2bd92beb2623825c9f214b6ec1ec897ce7b6a6f2fd437b69b1d26515e",
-              "kernel-7.2.4-100.fc43.src.rpm": "7ac62f9b0116946a207e76ef632ea28561486f1a83f1e5b5d88fd103c916e225",
-              "kernel-core-7.2.4-100.fc43.aarch64.rpm": "c1dd9b597fa414d2f597bc8104e161c9f128652ac979c22be73e91636d85c122",
-              "kernel-devel-7.2.4-100.fc43.aarch64.rpm": "9995c1724c39c66967259d23adf65b4bdc16ef831a89e2e2ed68cfe5ebc64a20",
-              "kernel-modules-core-7.2.4-100.fc43.aarch64.rpm": "2670307d51042e01bd315d84c36e59c7935ac18c8f4803887134d0d7deeb8906",
-              "rust-1.98.0-1.fc43.aarch64.rpm": "6cacd394ba78b4bcc6a024ff325afe838b61dd14c12b8c95bff62e9b3165a25e",
-              "rust-src-1.98.0-1.fc43.noarch.rpm": "895bcb00ab39745c3d06ec00f6be5458f7e1e0fb4585d3f733397fd6bbfeaf22",
-              "rust-std-static-1.98.0-1.fc43.aarch64.rpm": "92de8f0255f3975cfc4b5313bc96368fce8c6b80b0ff9e88c5ef23630697a498",
-              "rustfmt-1.98.0-1.fc43.aarch64.rpm": "17030d937e3d93a49b03c7fcd9630602d098f39acb74aff6a9d8b82dc1da7def"
+              "cargo-1.99.1-2.fc43.aarch64.rpm": "0dbea35a664ebad8d8c7d16726b63f278157e32bc32384a43a7d74a26cc4d2f1",
+              "kernel-7.3.3-100.fc43.src.rpm": "a39345ef854138e0cdc6ba738df9c331d45f0dc01e4161749d843353271088ce",
+              "kernel-core-7.3.3-100.fc43.aarch64.rpm": "7854132b64b7b867ede675e610f8e4c5f090f68d6276a888ac092bbe4607b0e2",
+              "kernel-devel-7.3.3-100.fc43.aarch64.rpm": "90c9f283d675bf2c84c4352a36015feadd0b4edb05c4f33231c4a2efd4810b79",
+              "kernel-modules-core-7.3.3-100.fc43.aarch64.rpm": "193d9e92b29bee90a34039511703869bbaf1e87be080c4d092416b2197ba4f32",
+              "rust-1.99.1-2.fc43.aarch64.rpm": "cba26cc031f13d9aab60291268060a0fd1ecf1e7473a8a94910d12cb5c567d2f",
+              "rust-src-1.99.1-2.fc43.noarch.rpm": "9a14e8f7125152acd92be26076e715ce65754ddbfd5c6430c56bb2e8550f1095",
+              "rust-std-static-1.99.1-2.fc43.aarch64.rpm": "767c5c9f414e57cbef73954b3b59e35e5cdf9e66fb0a2f10f7d5d488ca30f0d0",
+              "rustfmt-1.99.1-2.fc43.aarch64.rpm": "b8c97a1c5755f5f63a7c337111ce51f1e6c7a6b34cf62ac79e3ce2aaaa31a489"
             }
           },
           {
-            "nvr": "kernel-7.2.5-100.fc43",
+            "nvr": "kernel-7.3.4-100.fc43",
             "signing_fingerprint": "c6e7f081cf80e13146676e88829b606631645531",
             "artifacts": {
-              "cargo-1.98.0-1.fc43.aarch64.rpm": "0e0535d2bd92beb2623825c9f214b6ec1ec897ce7b6a6f2fd437b69b1d26515e",
-              "kernel-7.2.5-100.fc43.src.rpm": "8e1048bd316560b4436ddf4857c4d3ba226f5de85a8a275d9f54c30166f4c687",
-              "kernel-core-7.2.5-100.fc43.aarch64.rpm": "b9003a6795cb7120b61dbb97709292d028ea777e15cfbfdb1b4fcfedf761f2b5",
-              "kernel-devel-7.2.5-100.fc43.aarch64.rpm": "6bc0ff4fbf66d37a606cc096be35f001665307389f052867ef3a5551f14acc6f",
-              "kernel-modules-core-7.2.5-100.fc43.aarch64.rpm": "ddc94f75fa241212067ba73794cea949dc515ecf36616de28c9d0f535735f73b",
-              "rust-1.98.0-1.fc43.aarch64.rpm": "6cacd394ba78b4bcc6a024ff325afe838b61dd14c12b8c95bff62e9b3165a25e",
-              "rust-src-1.98.0-1.fc43.noarch.rpm": "895bcb00ab39745c3d06ec00f6be5458f7e1e0fb4585d3f733397fd6bbfeaf22",
-              "rust-std-static-1.98.0-1.fc43.aarch64.rpm": "92de8f0255f3975cfc4b5313bc96368fce8c6b80b0ff9e88c5ef23630697a498",
-              "rustfmt-1.98.0-1.fc43.aarch64.rpm": "17030d937e3d93a49b03c7fcd9630602d098f39acb74aff6a9d8b82dc1da7def"
+              "cargo-1.99.1-2.fc43.aarch64.rpm": "0dbea35a664ebad8d8c7d16726b63f278157e32bc32384a43a7d74a26cc4d2f1",
+              "kernel-7.3.4-100.fc43.src.rpm": "f716f9dd5da6ba8f87533bb500490684019203e4e2e0f9e3ef7fec45bf1d0807",
+              "kernel-core-7.3.4-100.fc43.aarch64.rpm": "c92f11c723590a718c3ff0dc26f5ca20bd7f08e2eaada3e5f9b6c69c5d34aaff",
+              "kernel-devel-7.3.4-100.fc43.aarch64.rpm": "b51dd05e31e1e6375d54563ff28ff51f2a42d33a5b436c8d3dd4edb1e07a1c83",
+              "kernel-modules-core-7.3.4-100.fc43.aarch64.rpm": "ca333dbc097e14ba75976f3ffabc95a701af008d4248dd2b6744ce7ade61c22b",
+              "rust-1.99.1-2.fc43.aarch64.rpm": "cba26cc031f13d9aab60291268060a0fd1ecf1e7473a8a94910d12cb5c567d2f",
+              "rust-src-1.99.1-2.fc43.noarch.rpm": "9a14e8f7125152acd92be26076e715ce65754ddbfd5c6430c56bb2e8550f1095",
+              "rust-std-static-1.99.1-2.fc43.aarch64.rpm": "767c5c9f414e57cbef73954b3b59e35e5cdf9e66fb0a2f10f7d5d488ca30f0d0",
+              "rustfmt-1.99.1-2.fc43.aarch64.rpm": "b8c97a1c5755f5f63a7c337111ce51f1e6c7a6b34cf62ac79e3ce2aaaa31a489"
             }
           }
         ]
@@ -195,65 +195,65 @@
       "architectures": {
         "x86_64": [
           {
-            "nvr": "kernel-7.2.4-200.fc44",
+            "nvr": "kernel-7.3.3-200.fc44",
             "signing_fingerprint": "36f612dcf27f7d1a48a835e4dbfcf71c6d9f90a6",
             "artifacts": {
-              "cargo-1.98.0-1.fc44.x86_64.rpm": "f6f88ce41f2d697e3f9b794fb099d356193e2bbb62b3c56817128d1daa0bbc0e",
-              "kernel-7.2.4-200.fc44.src.rpm": "20f6705b8e036a9d6e655345118c4cca0887e202fcb0d1321c9f2c02c549e921",
-              "kernel-core-7.2.4-200.fc44.x86_64.rpm": "869f1c53563656bdf5c096ae6ba8193e184c741e8cd886a511710397666b53fb",
-              "kernel-devel-7.2.4-200.fc44.x86_64.rpm": "f97f00344a8bd3d66211ade44f3ae17d1cd0c70b11b956ba73c6bceb19329219",
-              "kernel-modules-core-7.2.4-200.fc44.x86_64.rpm": "5ac36df3649b9cd7ebf845039227d48217ac8562e5f520648673525dfe22838e",
-              "rust-1.98.0-1.fc44.x86_64.rpm": "03d0556246f364574aed425c840e3a21c5a50cf86de798a06aaa282c975355b3",
-              "rust-src-1.98.0-1.fc44.noarch.rpm": "bbaf07fbfa5bb497c1e8d89a40cfe5dcabf248b0a610e2ed5358725b4f7d5dec",
-              "rust-std-static-1.98.0-1.fc44.x86_64.rpm": "8bf0726f96a878483115a19020ea99540224e367157e42ec93eab880e3d871a0",
-              "rustfmt-1.98.0-1.fc44.x86_64.rpm": "5f0918c4bf8cbaab0017e3ecead92ddac70b4815696e80dd4d6e902b6afeb410"
+              "cargo-1.99.1-2.fc44.x86_64.rpm": "a531922ce0a276a5ffbea099badd5d21230dec4b463ed93b08a9ce9ec4df89de",
+              "kernel-7.3.3-200.fc44.src.rpm": "602e8a3b636a17438bd92001fb542844820f2a86c53b793c76e5d9dbfbbf1e29",
+              "kernel-core-7.3.3-200.fc44.x86_64.rpm": "a64cfbc5c9344bca91b6c76f286179a2f098e77de33e0e4fddab6bcfb6b09594",
+              "kernel-devel-7.3.3-200.fc44.x86_64.rpm": "e846ece3daa9ff5f563bc663f8c31488050d00726dcaff0ba46b9df62e2788d0",
+              "kernel-modules-core-7.3.3-200.fc44.x86_64.rpm": "05a719a56889e9458823debfee07aced35a20254ae1b57bcbbdd72bc6eab7a08",
+              "rust-1.99.1-2.fc44.x86_64.rpm": "ede060cf71078d17535deb09616f51bc52b694cab7dc91e4935c24566941ffc8",
+              "rust-src-1.99.1-2.fc44.noarch.rpm": "28542e0a1166855589d0b4c6aeb668eac2c6ab6e62d5df833ba841c3479eb974",
+              "rust-std-static-1.99.1-2.fc44.x86_64.rpm": "8dd8f28444ec80ec680bc01e514a8210bfcd9ca6dede01f5ab3da6157283476e",
+              "rustfmt-1.99.1-2.fc44.x86_64.rpm": "251bbdc70a23b4e2c84faec6191bb61055a928e3d43bb0259714d50f84699650"
             }
           },
           {
-            "nvr": "kernel-7.2.5-200.fc44",
+            "nvr": "kernel-7.3.4-200.fc44",
             "signing_fingerprint": "36f612dcf27f7d1a48a835e4dbfcf71c6d9f90a6",
             "artifacts": {
-              "cargo-1.98.1-1.fc44.x86_64.rpm": "b32e8b630c55c5ae0df6a3efdf58173974d4dc462a2e2be7a10cd18ea365d30f",
-              "kernel-7.2.5-200.fc44.src.rpm": "5837b7f983afed8d2da96b06a1fdb95b3cc8d9ac91b58257ec47725fc452064a",
-              "kernel-core-7.2.5-200.fc44.x86_64.rpm": "e0f975e67f4bbc43b323c432031cb016eaa4d0844d4e551cbaf7b58366a83525",
-              "kernel-devel-7.2.5-200.fc44.x86_64.rpm": "ae1e721889284c078c5cf7c4a51524bbb4d665f69fe0c34ef39b20385e3af2fe",
-              "kernel-modules-core-7.2.5-200.fc44.x86_64.rpm": "799e3ca6648e782e462c8d4f6cbc9664abeda247405961f42f64b92b46264196",
-              "rust-1.98.1-1.fc44.x86_64.rpm": "4f4a346f18eddff7ee512850a65e9a0a6b0f1ccfe96b1e665a99b6d02dacfa76",
-              "rust-src-1.98.1-1.fc44.noarch.rpm": "2f0b0eb989b366ff5a18b7e712cf21b1d5c1800d74f3410d217777e4d1d2b1b0",
-              "rust-std-static-1.98.1-1.fc44.x86_64.rpm": "612185594cb772f5320d5c9a97dd226390fb32972389a47a99b3cb07786c39c4",
-              "rustfmt-1.98.1-1.fc44.x86_64.rpm": "9d9803ebd806cec9be934baa3b8d77778bb24476ee1c54d968212f0c1519d94b"
+              "cargo-1.99.1-2.fc44.x86_64.rpm": "a531922ce0a276a5ffbea099badd5d21230dec4b463ed93b08a9ce9ec4df89de",
+              "kernel-7.3.4-200.fc44.src.rpm": "a4e236d22922ca27763f8ef4ecedf615d6ab1573d97a6ca5c2754ce88b580b6c",
+              "kernel-core-7.3.4-200.fc44.x86_64.rpm": "ceb2c1c16d5c280737eb49d53a6cf3b762f8f6b4746101dee7705baffadcb999",
+              "kernel-devel-7.3.4-200.fc44.x86_64.rpm": "40d961d85e01f0bc3efd70c9e40ea7b6370375856431c38cf61ccfb5463132da",
+              "kernel-modules-core-7.3.4-200.fc44.x86_64.rpm": "d1db68b7d8ac8b9b635d047482753beb78e175e97f8ffd1ef6d3f742a3f375cb",
+              "rust-1.99.1-2.fc44.x86_64.rpm": "ede060cf71078d17535deb09616f51bc52b694cab7dc91e4935c24566941ffc8",
+              "rust-src-1.99.1-2.fc44.noarch.rpm": "28542e0a1166855589d0b4c6aeb668eac2c6ab6e62d5df833ba841c3479eb974",
+              "rust-std-static-1.99.1-2.fc44.x86_64.rpm": "8dd8f28444ec80ec680bc01e514a8210bfcd9ca6dede01f5ab3da6157283476e",
+              "rustfmt-1.99.1-2.fc44.x86_64.rpm": "251bbdc70a23b4e2c84faec6191bb61055a928e3d43bb0259714d50f84699650"
             }
           }
         ],
         "aarch64": [
           {
-            "nvr": "kernel-7.2.4-200.fc44",
+            "nvr": "kernel-7.3.3-200.fc44",
             "signing_fingerprint": "36f612dcf27f7d1a48a835e4dbfcf71c6d9f90a6",
             "artifacts": {
-              "cargo-1.98.0-1.fc44.aarch64.rpm": "fac732f3dd3ab0c834dd9a5d7444444bed1f720622d061af41b73f576a6a7f0f",
-              "kernel-7.2.4-200.fc44.src.rpm": "20f6705b8e036a9d6e655345118c4cca0887e202fcb0d1321c9f2c02c549e921",
-              "kernel-core-7.2.4-200.fc44.aarch64.rpm": "cffc706478ac60cff19decbd07b64519efdc0461d5be98eed85414e48ffcbbd9",
-              "kernel-devel-7.2.4-200.fc44.aarch64.rpm": "5c5e29738d4854f265cd70ae5ffbe97bfcdf6733a7315faf35059091de9da2a0",
-              "kernel-modules-core-7.2.4-200.fc44.aarch64.rpm": "5a9aab24c43f54f47bf6f69fa3b71b1b6442f035d9008b16078832ca8011e0da",
-              "rust-1.98.0-1.fc44.aarch64.rpm": "b6ff1a8f1c319376fc813c78d4b66d9efd03fa192d860e25876a67d638e05d84",
-              "rust-src-1.98.0-1.fc44.noarch.rpm": "bbaf07fbfa5bb497c1e8d89a40cfe5dcabf248b0a610e2ed5358725b4f7d5dec",
-              "rust-std-static-1.98.0-1.fc44.aarch64.rpm": "686becb6693760aca676d67a4966a6ac5b34cbba818c08ce46cc045c20a6d8e1",
-              "rustfmt-1.98.0-1.fc44.aarch64.rpm": "3401be49a90c532d26a54a887818b24c81438cdacb630218f9497b9fedf01499"
+              "cargo-1.99.1-2.fc44.aarch64.rpm": "34abc72aa7c71c38eadeddfc9bd260185dcfa907fa3253799d2310528a835540",
+              "kernel-7.3.3-200.fc44.src.rpm": "602e8a3b636a17438bd92001fb542844820f2a86c53b793c76e5d9dbfbbf1e29",
+              "kernel-core-7.3.3-200.fc44.aarch64.rpm": "f3fe7a3b849c0241b47c01551e39bafc367de1e9cb407fc2114bdba3dbf1f8d3",
+              "kernel-devel-7.3.3-200.fc44.aarch64.rpm": "4c12402b5dfa8600f21f4783e625b5582924067a8dd60efe698fa4331ee52c1d",
+              "kernel-modules-core-7.3.3-200.fc44.aarch64.rpm": "b5b6793ee20427d604b316bb00ce6c078b6ad51c691ae935408678de1f0acdb5",
+              "rust-1.99.1-2.fc44.aarch64.rpm": "433f70acb60d743b2a1feb2f4aa8fca61ee1e75caac237b9e1455b8046e34ef6",
+              "rust-src-1.99.1-2.fc44.noarch.rpm": "28542e0a1166855589d0b4c6aeb668eac2c6ab6e62d5df833ba841c3479eb974",
+              "rust-std-static-1.99.1-2.fc44.aarch64.rpm": "c198b02856ca20cd7b138be27cea5d125fb6ff30f9f5264ef6d33c86a43fdefd",
+              "rustfmt-1.99.1-2.fc44.aarch64.rpm": "2abbcc8a9a0be2861b280ff8563c0e08465ea101882c3900c3d3ff68d6d4576d"
             }
           },
           {
-            "nvr": "kernel-7.2.5-200.fc44",
+            "nvr": "kernel-7.3.4-200.fc44",
             "signing_fingerprint": "36f612dcf27f7d1a48a835e4dbfcf71c6d9f90a6",
             "artifacts": {
-              "cargo-1.98.1-1.fc44.aarch64.rpm": "dc182e51e7224c769e847e5abe68b2685d5bebde024beef724729a34e4da437f",
-              "kernel-7.2.5-200.fc44.src.rpm": "5837b7f983afed8d2da96b06a1fdb95b3cc8d9ac91b58257ec47725fc452064a",
-              "kernel-core-7.2.5-200.fc44.aarch64.rpm": "f5b17536baf8270cc96261f5c99890cb533297031f97d88c9c4b16d63f57a3bb",
-              "kernel-devel-7.2.5-200.fc44.aarch64.rpm": "2bb0001a1e64f6570bffaeae69606bd701ec87680aa73ba4241d45a84f8c6e53",
-              "kernel-modules-core-7.2.5-200.fc44.aarch64.rpm": "189afebdf95763ea12e3d7f97f471e9847d68eac9faa4b7a872163cbfa2c7d0f",
-              "rust-1.98.1-1.fc44.aarch64.rpm": "a7bac3f9c15bc2980cf04b8043d807d18ee3c30d50cb43455fe3dccd69355955",
-              "rust-src-1.98.1-1.fc44.noarch.rpm": "2f0b0eb989b366ff5a18b7e712cf21b1d5c1800d74f3410d217777e4d1d2b1b0",
-              "rust-std-static-1.98.1-1.fc44.aarch64.rpm": "a242bf67ab7a37c616ecb569e9c125d0250369411dcc8a6ff8f33f518b2f0148",
-              "rustfmt-1.98.1-1.fc44.aarch64.rpm": "e3d70b1953670f65d85bdcde3ddb285b84626094d063758b0d5628bdcefdd8ec"
+              "cargo-1.99.1-2.fc44.aarch64.rpm": "34abc72aa7c71c38eadeddfc9bd260185dcfa907fa3253799d2310528a835540",
+              "kernel-7.3.4-200.fc44.src.rpm": "a4e236d22922ca27763f8ef4ecedf615d6ab1573d97a6ca5c2754ce88b580b6c",
+              "kernel-core-7.3.4-200.fc44.aarch64.rpm": "5e93f7f355657a78f3eefaf38db8c7a69e1ad548ed9c57d06a5a5c5f7aecfd4b",
+              "kernel-devel-7.3.4-200.fc44.aarch64.rpm": "ff633e71a95027da6b34533b7a41a562e8baebc1101f8caac2e876f9a2e35f04",
+              "kernel-modules-core-7.3.4-200.fc44.aarch64.rpm": "62df76f7cdecabd6f739a48712d15febfd63f4fcdd18e194bfb768de85a3ae19",
+              "rust-1.99.1-2.fc44.aarch64.rpm": "433f70acb60d743b2a1feb2f4aa8fca61ee1e75caac237b9e1455b8046e34ef6",
+              "rust-src-1.99.1-2.fc44.noarch.rpm": "28542e0a1166855589d0b4c6aeb668eac2c6ab6e62d5df833ba841c3479eb974",
+              "rust-std-static-1.99.1-2.fc44.aarch64.rpm": "c198b02856ca20cd7b138be27cea5d125fb6ff30f9f5264ef6d33c86a43fdefd",
+              "rustfmt-1.99.1-2.fc44.aarch64.rpm": "2abbcc8a9a0be2861b280ff8563c0e08465ea101882c3900c3d3ff68d6d4576d"
             }
           }
         ]
@@ -266,23 +266,23 @@
       "architectures": {
         "x86_64": [
           {
-            "snapshot": "20260909",
+            "snapshot": "20261116",
             "packages": {
-              "kernel-default": "7.2.4-1.1",
-              "kernel-default-devel": "7.2.4-1.1",
-              "kernel-devel": "7.2.4-1.1",
-              "kernel-source": "7.2.4-1.1",
-              "kernel-syms": "7.2.4-1.1"
+              "kernel-default": "7.3.4-1.1",
+              "kernel-default-devel": "7.3.4-1.1",
+              "kernel-devel": "7.3.4-1.1",
+              "kernel-source": "7.3.4-1.1",
+              "kernel-syms": "7.3.4-1.1"
             }
           },
           {
-            "snapshot": "20260914",
+            "snapshot": "20261120",
             "packages": {
-              "kernel-default": "7.2.5-1.1",
-              "kernel-default-devel": "7.2.5-1.1",
-              "kernel-devel": "7.2.5-1.1",
-              "kernel-source": "7.2.5-1.1",
-              "kernel-syms": "7.2.5-1.1"
+              "kernel-default": "7.3.5-1.1",
+              "kernel-default-devel": "7.3.5-1.1",
+              "kernel-devel": "7.3.5-1.1",
+              "kernel-source": "7.3.5-1.1",
+              "kernel-syms": "7.3.5-1.1"
             }
           }
         ]

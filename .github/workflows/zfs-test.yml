@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Start SeaweedFS
         run: bash .github/scripts/seaweedfs.sh start zerofs-zfs-test
@@ -21,9 +21,10 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y nbd-client zfsutils-linux wget pigz pixz parallel
+          sudo modprobe nbd
 
       - name: Fetch the prebuilt ZeroFS binary
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: zerofs-ci-bin
           path: zerofs/target/ci
@@ -96,7 +97,8 @@ jobs:
       - name: Connect NBD device
         run: |
           echo "Connecting to NBD device..."
-          sudo nbd-client 127.0.0.1 10809 /dev/nbd0 -N test-device
+          sudo udevadm settle
+          sudo nbd-client 127.0.0.1 10809 /dev/nbd0 -N test-device || { sudo dmesg | tail -50; exit 1; }
 
           sudo blockdev --getsize64 /dev/nbd0
           sudo fdisk -l /dev/nbd0
@@ -128,19 +130,19 @@ jobs:
       - name: Download and extract Linux kernel
         run: |
           # Download Linux kernel source
-          echo "Downloading Linux kernel 7.2-rc1..."
+          echo "Downloading Linux kernel 7.2..."
           cd /mnt/zfsdata
-          sudo wget -q https://git.kernel.org/torvalds/t/linux-7.2-rc1.tar.gz
+          sudo wget -q https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.2.tar.gz
 
           # Show download size
-          ls -lh linux-7.2-rc1.tar.gz
+          ls -lh linux-7.2.tar.gz
 
           echo "Extracting kernel source..."
-          time sudo tar -I pigz -xf linux-7.2-rc1.tar.gz
+          time sudo tar -I pigz -xf linux-7.2.tar.gz
 
           # Count files to verify extraction
           echo "Counting extracted files..."
-          sudo find linux-7.2-rc1 -type f | wc -l
+          sudo find linux-7.2 -type f | wc -l
 
       - name: Test ZFS operations
         run: |

@@ -20,7 +20,7 @@ jobs:
     name: Build instrumented binary for profiling
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Install Rust with PGO support
         uses: dtolnay/rust-toolchain@stable
@@ -46,7 +46,7 @@ jobs:
       # profile output path is chosen at runtime via LLVM_PROFILE_FILE, so the
       # same binary profiles 9p/fuse/zfs/nfs without a rebuild per matrix leg.
       - name: Upload instrumented binary
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: zerofs-instrumented
           path: zerofs/target/x86_64-unknown-linux-musl/release/zerofs
@@ -61,7 +61,7 @@ jobs:
         test: [9p, fuse, zfs-on-zerofs, nfs-kernel-compile]
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # llvm-tools-preview supplies llvm-profdata for the merge step; no
       # compilation happens here, so the musl target/toolchain aren't needed.
@@ -71,7 +71,7 @@ jobs:
           components: llvm-tools-preview
 
       - name: Download instrumented binary
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: zerofs-instrumented
           path: zerofs/target/x86_64-unknown-linux-musl/release/
@@ -93,6 +93,7 @@ jobs:
             sudo apt-get install -y fuse3
           elif [ "${{ matrix.test }}" = "zfs-on-zerofs" ]; then
             sudo apt-get install -y nbd-client zfsutils-linux wget pigz pixz parallel
+            sudo modprobe nbd
           elif [ "${{ matrix.test }}" = "nfs-kernel-compile" ]; then
             sudo apt-get install -y nfs-common
           fi
@@ -151,9 +152,9 @@ jobs:
             sudo mkdir -p /mnt/zerofs
             sudo mount -t 9p -o trans=tcp,port=5564,version=9p2000.L,cache=mmap,access=user 127.0.0.1 /mnt/zerofs
             cd /mnt/zerofs
-            wget -q https://git.kernel.org/torvalds/t/linux-7.2-rc1.tar.gz
-            tar -xf linux-7.2-rc1.tar.gz
-            cd linux-7.2-rc1
+            wget -q https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.2.tar.gz
+            tar -xf linux-7.2.tar.gz
+            cd linux-7.2
             make tinyconfig
             make -j$(nproc)
             cd /mnt/zerofs
@@ -207,9 +208,9 @@ jobs:
               sleep 0.5
             done
             cd /mnt/zerofs
-            wget -q https://git.kernel.org/torvalds/t/linux-7.2-rc1.tar.gz
-            tar -xf linux-7.2-rc1.tar.gz
-            cd linux-7.2-rc1
+            wget -q https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.2.tar.gz
+            tar -xf linux-7.2.tar.gz
+            cd linux-7.2
             make tinyconfig
             make -j$(nproc)
             cd /mnt/zerofs
@@ -263,13 +264,14 @@ jobs:
             sudo mkdir -p /mnt/zerofs/.nbd
             sudo truncate -s 3G /mnt/zerofs/.nbd/test-device
             sudo umount /mnt/zerofs
-            sudo nbd-client 127.0.0.1 10809 /dev/nbd0 -N test-device
+            sudo udevadm settle
+            sudo nbd-client 127.0.0.1 10809 /dev/nbd0 -N test-device || { sudo dmesg | tail -50; exit 1; }
             sudo zpool create testpool /dev/nbd0
             sudo zfs create testpool/data
             sudo zfs set mountpoint=/mnt/zfsdata testpool/data
             cd /mnt/zfsdata
-            sudo wget -q https://git.kernel.org/torvalds/t/linux-7.2-rc1.tar.gz
-            sudo tar -xf linux-7.2-rc1.tar.gz
+            sudo wget -q https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.2.tar.gz
+            sudo tar -xf linux-7.2.tar.gz
             sudo zfs snapshot testpool/data@snapshot1
             kill -TERM $ZEROFS_PID || true
             wait $ZEROFS_PID || true
@@ -311,9 +313,9 @@ jobs:
             sudo mkdir -p /mnt/zerofs
             sudo mount -t nfs -o vers=3,async,nolock,rsize=1048576,wsize=1048576,tcp,port=2049,mountport=2049,hard 127.0.0.1:/ /mnt/zerofs
             cd /mnt/zerofs
-            wget -q https://git.kernel.org/torvalds/t/linux-7.2-rc1.tar.gz
-            tar -xf linux-7.2-rc1.tar.gz
-            cd linux-7.2-rc1
+            wget -q https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.2.tar.gz
+            tar -xf linux-7.2.tar.gz
+            cd linux-7.2
             make tinyconfig
             make -j$(nproc)
             cd /
@@ -338,7 +340,7 @@ jobs:
           cp zerofs/Cargo.lock pgo-data/
 
       - name: Upload PGO profile data
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: pgo-profile-data-${{ matrix.test }}
           path: pgo-data/
@@ -349,7 +351,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Install Rust with PGO support
         uses: dtolnay/rust-toolchain@stable
@@ -357,7 +359,7 @@ jobs:
           components: llvm-tools-preview
 
       - name: Download all PGO profile data
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           pattern: pgo-profile-data-*
           path: pgo-artifacts/
@@ -378,7 +380,7 @@ jobs:
           cp pgo-artifacts/pgo-profile-data-*/Cargo.lock pgo-data/ || true
 
       - name: Upload merged PGO profile data
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: pgo-profile-data-merged
           path: pgo-data/
@@ -387,9 +389,9 @@ jobs:
     name: Build WebUI
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: "22"
           cache: "npm"
@@ -413,7 +415,7 @@ jobs:
         run: make webui
 
       - name: Upload WebUI dist
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: webui-dist
           path: webui/dist/
@@ -456,16 +458,16 @@ jobs:
             platform: freebsd
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Download PGO profile data
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: pgo-profile-data-merged
           path: pgo-data/
 
       - name: Download WebUI dist
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: webui-dist
           path: webui/dist/
@@ -616,9 +618,9 @@ jobs:
           done
 
           cd /mnt/zerofs
-          wget -q https://git.kernel.org/torvalds/t/linux-7.2-rc1.tar.gz
-          tar -xf linux-7.2-rc1.tar.gz
-          cd linux-7.2-rc1
+          wget -q https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.2.tar.gz
+          tar -xf linux-7.2.tar.gz
+          cd linux-7.2
           make tinyconfig
           make -j$(nproc)
           cd /mnt/zerofs
@@ -655,12 +657,12 @@ jobs:
           ls -lh artifacts/
 
       - name: Generate attestation for binary
-        uses: actions/attest-build-provenance@v1
+        uses: actions/attest-build-provenance@v4
         with:
           subject-path: artifacts/zerofs-${{ matrix.platform }}-${{ matrix.arch }}-pgo
 
       - name: Upload artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: zerofs-${{ matrix.platform }}-${{ matrix.arch }}-pgo
           path: artifacts/
@@ -677,7 +679,7 @@ jobs:
 
     steps:
       - name: Download all artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           path: artifacts
           pattern: zerofs-*-pgo
@@ -696,7 +698,7 @@ jobs:
           sha256sum zerofs-pgo-multiplatform.tar.gz > zerofs-pgo-multiplatform.tar.gz.sha256
 
       - name: Upload combined release
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: zerofs-pgo-release
           path: |
@@ -705,7 +707,7 @@ jobs:
           retention-days: 90
 
       - name: Generate attestations
-        uses: actions/attest-build-provenance@v1
+        uses: actions/attest-build-provenance@v4
         with:
           subject-path: |
             zerofs-pgo-multiplatform.tar.gz
